@@ -1,0 +1,219 @@
+body
+{
+    background-image: url(img/background.png);
+    background-size: cover;
+}
+.nav
+{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin: 30px;
+}
+.logo
+{
+    font-size: larger;
+    font-family: "Dancing Script", cursive;
+}
+.navbar
+{
+    display: flex;
+    gap: 20px;
+    color: white;
+}
+.navbar a
+{
+    text-decoration: none;
+    color: white;
+}
+.main1
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;      
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+.zurag1
+{
+    position: relative;
+    aspect-ratio: 1 / 0.9;
+}
+
+.zurag1 img
+{
+    position: absolute;
+    display: block;
+    object-fit: cover;         
+    object-position: center 25%; 
+}
+.zur1
+{
+    left: 12%;
+    top: 0;
+    width: 66%;
+    height: 66%;
+    z-index: 2;
+}
+.zur2
+{
+    left: -5%;
+    top: 48%;
+    width: 48%;
+    height: 50%;
+    z-index: 1;
+    transform: scaleX(-1);     
+}
+.zur3
+{
+    left: 56%;
+    top: 58%;
+    width: 24%;
+    height: 44%;
+    z-index: 3;
+    border: 3px solid #111;
+}   
+.text
+{
+    flex: 1;
+    color: white;
+    opacity: 90%; 
+}
+.paragraph
+{
+    opacity: 60%;
+}
+.btn
+{
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.main2
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;      
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+.zurag2
+{
+    position: relative;
+    aspect-ratio: 1 / 0.9;
+}
+.zurag2 img
+{
+    position: absolute;
+    display: block;
+    object-fit: cover;         
+    object-position: center 25%; 
+}
+.zur4
+{
+    left: 12%;
+    top: 0;
+    z-index: 2;
+    
+}
+.zur5
+{
+    left: 0;
+    top: 60%;
+    width: 24%;
+    height: 44%;
+    z-index: 3;
+    border: 3px solid #111;
+}   
+.zur6
+{
+    left: 56%;
+    top: 70%;
+    z-index: 1;
+}
+.main3
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;      
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+.zurag3
+{
+    position: relative;
+    aspect-ratio: 1 / 0.9;
+}
+
+.zurag3 img
+{
+    position: absolute;
+    display: block;
+    object-fit: cover;         
+    object-position: center 25%; 
+}
+.zur9
+{
+    left: 12%;
+    top: 0;
+    width: 66%;
+    height: 66%;
+    z-index: 2;
+}
+.zur7
+{
+    left: -5%;
+    top: 48%;
+    width: 48%;
+    height: 50%;
+    z-index: 1;
+    transform: scaleX(-1);     
+}
+.zur8
+{
+    left: 56%;
+    top: 58%;
+    width: 24%;
+    height: 44%;
+    z-index: 3;
+    border: 3px solid #111;
+} 
+hr
+{
+    border: none;
+    border-top: 2px solid gray;
+}
+
+.biglogo h1
+{
+    margin-top: 50px;
+    color: white;
+    text-align: center;
+    font-family: "Dancing Script", cursive;
+}
+.ug
+{
+    color: white;
+    text-align: center;
+    opacity: 70%;
+}
+.footer
+{
+    text-align: center;
+}
+
+.footer a
+{
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+}
